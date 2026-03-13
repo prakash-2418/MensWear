@@ -1,0 +1,103 @@
+.footer {
+  background: var(--black-light);
+  border-top: 1px solid rgba(212,168,83,0.15);
+  padding: 60px 0 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-logo .logo-text {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: 3px;
+  display: block;
+}
+
+.footer-logo .logo-sub {
+  font-size: 0.6rem;
+  letter-spacing: 5px;
+  color: var(--grey);
+  text-transform: uppercase;
+}
+
+.footer-desc {
+  color: var(--grey);
+  font-size: 0.9rem;
+  margin-top: 16px;
+  line-height: 1.7;
+}
+
+.footer-rating {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: var(--gold);
+}
+
+.footer-col h4 {
+  color: var(--gold);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.footer-col a {
+  display: block;
+  color: var(--grey);
+  font-size: 0.9rem;
+  padding: 6px 0;
+  transition: var(--transition);
+}
+
+.footer-col a:hover {
+  color: var(--gold);
+  padding-left: 8px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 10px;
+  color: var(--grey);
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.contact-item svg {
+  color: var(--gold);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding: 20px 0;
+  text-align: center;
+  color: var(--grey);
+  font-size: 0.85rem;
+}
+
+.footer-bottom .heart {
+  color: var(--danger);
+  vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
